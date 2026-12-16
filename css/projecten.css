@@ -1,0 +1,97 @@
+/* ============================================================
+   PROJECTEN.CSS | Kaarten als link en de pagina van één project
+   ============================================================ */
+
+.carousel-controls[hidden],
+[data-cms-collection-empty][hidden] {
+  display: none;
+}
+
+.project-card__info:focus-visible {
+  outline: 3px solid var(--brand-primary);
+  outline-offset: 4px;
+}
+
+.project__inner {
+  max-width: 900px;
+}
+
+.project__photo {
+  position: relative;
+  height: 560px;
+  margin-bottom: 40px;
+  overflow: hidden;
+  background: #1a1a1a;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+}
+
+.project__photo > img,
+.project__photo img-comparison-slider,
+.project__photo .comparison-figure,
+.project__photo .comparison-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+}
+
+.project__photo img-comparison-slider {
+  --divider-width: 2px;
+  --divider-color: rgba(255, 255, 255, 0.6);
+  --default-handle-opacity: 1;
+}
+
+/* De schuif geeft de foto zelf geen hoogte mee. */
+.project__photo .comparison-figure img {
+  height: 560px;
+}
+
+.project__intro {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--brand-dark);
+}
+
+.project__text {
+  margin-top: 24px;
+}
+
+.project__text > * + * {
+  margin-top: 16px;
+}
+
+.project__text ul,
+.project__text ol {
+  padding-left: 22px;
+  list-style: revert;
+}
+
+.project__text a {
+  color: var(--brand-primary);
+  text-decoration: underline;
+}
+
+.project__gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.project__gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.project__more {
+  padding-top: 0;
+}
+
+@media (max-width: 768px) {
+  .project__photo,
+  .project__photo .comparison-figure img {
+    height: 380px;
+  }
+}

@@ -197,148 +197,66 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // === PROJECT CAROUSEL ===
+  // De kaarten komen uit het CMS. Hier verdelen we ze over slides: twee naast elkaar, op mobiel één.
   const projectTrack = document.querySelector('.projects__track');
-  const projectDotsContainer = document.querySelector('#projectDots');
-  let allProjectSlides;
-  let allProjectDots;
-  let isMobileProjects = window.innerWidth <= 768;
+  const projectDots = document.getElementById('projectDots');
+  const projectCards = projectTrack ? Array.from(projectTrack.querySelectorAll('.project-card')) : [];
 
-  // Store original HTML so we can restore on resize
-  const originalProjectTrackHTML = projectTrack ? projectTrack.innerHTML : '';
-  const originalProjectDotsHTML = projectDotsContainer ? projectDotsContainer.innerHTML : '';
+  if (projectDots && projectCards.length) {
+    const mobile = window.matchMedia('(max-width: 768px)');
+    let slides = [];
+    let perSlide = 0;
+    let current = 0;
+    let timer;
 
-  function buildMobileProjectSlides() {
-    if (!projectTrack || !projectDotsContainer) return;
+    const show = (index) => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+      Array.from(projectDots.children).forEach((dot, i) => dot.classList.toggle('active', i === current));
+    };
+    const go = (index) => {
+      show(index);
+      clearInterval(timer);
+      if (slides.length > 1) timer = setInterval(() => show(current + 1), 18000);
+    };
 
-    // Collect all project cards from all slides
-    const cards = Array.from(projectTrack.querySelectorAll('.project-card'));
-
-    // Rebuild track: one card per slide
-    projectTrack.innerHTML = '';
-    cards.forEach((card, i) => {
-      const slide = document.createElement('div');
-      slide.classList.add('projects__slide');
-      if (i === 0) slide.classList.add('active');
-      const grid = document.createElement('div');
-      grid.classList.add('projects__grid');
-      grid.appendChild(card);
-      slide.appendChild(grid);
-      projectTrack.appendChild(slide);
-    });
-
-    // Rebuild dots
-    projectDotsContainer.innerHTML = '';
-    cards.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.classList.add('carousel-dot');
-      if (i === 0) dot.classList.add('active');
-      dot.setAttribute('data-slide', i);
-      projectDotsContainer.appendChild(dot);
-    });
-  }
-
-  function restoreDesktopProjectSlides() {
-    if (!projectTrack || !projectDotsContainer) return;
-    projectTrack.innerHTML = originalProjectTrackHTML;
-    projectDotsContainer.innerHTML = originalProjectDotsHTML;
-  }
-
-  function initProjectCarousel() {
-    allProjectSlides = document.querySelectorAll('.projects__slide');
-    allProjectDots = document.querySelectorAll('#projectDots .carousel-dot');
-
-    if (allProjectSlides.length <= 1) return;
-
-    let currentProjectSlide = 0;
-    let projectInterval;
-
-    function showProjectSlide(index) {
-      allProjectSlides.forEach(slide => slide.classList.remove('active'));
-      allProjectDots.forEach(dot => dot.classList.remove('active'));
-
-      currentProjectSlide = (index + allProjectSlides.length) % allProjectSlides.length;
-
-      allProjectSlides[currentProjectSlide].classList.add('active');
-      if (allProjectDots[currentProjectSlide]) {
-        allProjectDots[currentProjectSlide].classList.add('active');
+    const build = () => {
+      const next = mobile.matches ? 1 : 2;
+      if (next === perSlide) return;
+      perSlide = next;
+      slides = [];
+      for (let i = 0; i < projectCards.length; i += perSlide) {
+        const slide = document.createElement('div');
+        slide.className = 'projects__slide';
+        const grid = document.createElement('div');
+        grid.className = 'projects__grid';
+        grid.append(...projectCards.slice(i, i + perSlide));
+        slide.append(grid);
+        slides.push(slide);
       }
-    }
+      projectTrack.replaceChildren(...slides);
+      projectDots.replaceChildren(...slides.map((_, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'carousel-dot';
+        dot.setAttribute('aria-label', `Projecten slide ${i + 1}`);
+        dot.addEventListener('click', () => go(i));
+        return dot;
+      }));
+      projectDots.parentElement.hidden = slides.length < 2;
+      go(0);
+    };
 
-    function nextProjectSlide() {
-      showProjectSlide(currentProjectSlide + 1);
-    }
+    document.getElementById('projectPrev')?.addEventListener('click', () => go(current - 1));
+    document.getElementById('projectNext')?.addEventListener('click', () => go(current + 1));
 
-    function startProjectAutoPlay() {
-      projectInterval = setInterval(nextProjectSlide, 18000);
-    }
+    let touchX = 0;
+    projectTrack.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+    projectTrack.addEventListener('touchend', (e) => {
+      const diff = touchX - e.changedTouches[0].screenX;
+      if (mobile.matches && Math.abs(diff) > 50) go(current + (diff > 0 ? 1 : -1));
+    }, { passive: true });
 
-    function resetProjectAutoPlay() {
-      clearInterval(projectInterval);
-      startProjectAutoPlay();
-    }
-
-    allProjectDots.forEach((dot, index) => {
-      dot.addEventListener('click', () => {
-        showProjectSlide(index);
-        resetProjectAutoPlay();
-      });
-    });
-
-    const prevBtn = document.getElementById('projectPrev');
-    const nextBtn = document.getElementById('projectNext');
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        showProjectSlide(currentProjectSlide - 1);
-        resetProjectAutoPlay();
-      });
-    }
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        showProjectSlide(currentProjectSlide + 1);
-        resetProjectAutoPlay();
-      });
-    }
-
-    // Touch/swipe support for mobile
-    if (isMobileProjects) {
-      let pTouchStartX = 0;
-      const slider = document.querySelector('.projects__slider');
-      if (slider) {
-        slider.addEventListener('touchstart', (e) => {
-          pTouchStartX = e.changedTouches[0].screenX;
-        }, { passive: true });
-        slider.addEventListener('touchend', (e) => {
-          const diff = pTouchStartX - e.changedTouches[0].screenX;
-          if (Math.abs(diff) > 50) {
-            if (diff > 0) showProjectSlide(currentProjectSlide + 1);
-            else showProjectSlide(currentProjectSlide - 1);
-            resetProjectAutoPlay();
-          }
-        }, { passive: true });
-      }
-    }
-
-    startProjectAutoPlay();
+    mobile.addEventListener('change', build);
+    build();
   }
-
-  function setupProjects() {
-    const nowMobile = window.innerWidth <= 768;
-    if (nowMobile && !isMobileProjects) {
-      isMobileProjects = true;
-      buildMobileProjectSlides();
-      initProjectCarousel();
-    } else if (!nowMobile && isMobileProjects) {
-      isMobileProjects = false;
-      restoreDesktopProjectSlides();
-      initProjectCarousel();
-    }
-  }
-
-  // Initial setup
-  if (isMobileProjects) {
-    buildMobileProjectSlides();
-  }
-  initProjectCarousel();
-
-  window.addEventListener('resize', setupProjects);
 });

@@ -32,6 +32,7 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/projecten.css">
   <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.1.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
   <link rel="stylesheet" href="https://unpkg.com/img-comparison-slider@7.8.2/dist/styles.css" integrity="sha384-TYCxyqTqCrHZ0yHG2B7VENYnxnIBGWt8GHLLkGegAYCw+1UkvUd0YpsVPrt+8//z" crossorigin="anonymous">
   <script defer="" src="https://unpkg.com/img-comparison-slider@7.8.2/dist/index.js" integrity="sha384-c68xRjt7GB42rgPGgUu/Ks4w+AeRgR/cI9xt3K0YxBBt5yXJYE1VBq39ilNnpqEp" crossorigin="anonymous"></script>
@@ -150,7 +151,7 @@
   </script>
   <!-- NextShape CMS -->
   <script src="https://cms.nextshape.nl/loader.js" data-api-key="cms_hb8bquisem9jhy2eatmh"></script>
-<meta name="cms-build" content="b5a6862a8c90c5ff"></head>
+<meta name="cms-build" content="c36fbedcf2ccd6fa"></head>
 
 <body>
 
@@ -433,187 +434,210 @@
 
       <div class="projects__slider">
         <div class="projects__track">
-
-          <!-- Slide 1 -->
           <div class="projects__slide active">
-            <div class="projects__grid">
-              <div class="project-card" data-animate="">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/straatwerk-tuinpad-detail-768w.webp" srcset="images/straatwerk-tuinpad-detail-480w.webp 480w, images/straatwerk-tuinpad-detail-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" style="object-position: top;" alt="Straatwerk tuinpad voor renovatie" width="1206" height="1579" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/straatwerk-tuinpad-af-768w.webp" srcset="images/straatwerk-tuinpad-af-480w.webp 480w, images/straatwerk-tuinpad-af-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Straatwerk tuinpad na renovatie door ABC Bouw" width="1206" height="1579" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
+            <div class="projects__grid" data-cms-collection="projecten" data-cms-filter="uitgelicht">
+              <!--cms:items--><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="43084d12-eab0-4871-88bb-6ee99b21bb3a">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/straatwerk-tuinpad-detail-768w.webp" alt="Straatwerk tuinpad voor renovatie">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/straatwerk-tuinpad-af-768w.webp" alt="Straatwerk tuinpad na renovatie door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
                 </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_1_titel">Straatwerk tuinpad</h3>
-                    <p class="project-card__desc" data-cms="project_1_tekst">Nieuw tuinpad met strakke belijning en nette afwerking.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
-              </div>
-
-              <div class="project-card" data-animate="" data-delay="1">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/verbouw-keuken-af-768w.webp" srcset="images/verbouw-keuken-af-480w.webp 480w, images/verbouw-keuken-af-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Keuken voor sloopwerk" width="942" height="1291" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/sloopwerk-keuken-vloer-768w.webp" srcset="images/sloopwerk-keuken-vloer-480w.webp 480w, images/sloopwerk-keuken-vloer-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Keuken na sloopwerk door ABC Bouw" width="942" height="1208" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
-                </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_2_titel">Sloopwerk keuken</h3>
-                    <p class="project-card__desc" data-cms="project_2_tekst">Keuken volledig gestript en klaargemaakt voor nieuwe indeling.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
-              </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
             </div>
-          </div>
-
-          <!-- Slide 2 -->
-          <div class="projects__slide">
-            <div class="projects__grid">
-              <div class="project-card" data-animate="">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/grondwerk-tuin-voor-768w.webp" srcset="images/grondwerk-tuin-voor-480w.webp 480w, images/grondwerk-tuin-voor-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Achtertuin voor grondwerk en straatwerk" width="1181" height="1601" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/grondwerk-tuin-grond-768w.webp" srcset="images/grondwerk-tuin-grond-480w.webp 480w, images/grondwerk-tuin-grond-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Achtertuin na grondwerk door ABC Bouw" width="1206" height="1595" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
-                </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_3_titel">Straatwerk achtertuin</h3>
-                    <p class="project-card__desc" data-cms="project_3_tekst">Herinrichting van de achtertuin met strak eindresultaat.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/straatwerk-tuinpad">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Straatwerk tuinpad</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Nieuw tuinpad met strakke belijning en nette afwerking.</p>
               </div>
-
-              <div class="project-card" data-animate="" data-delay="1">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/keuken-voor-renovatie-768w.webp" srcset="images/keuken-voor-renovatie-480w.webp 480w, images/keuken-voor-renovatie-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Keuken voor sloopwerk" width="942" height="1228" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/sloopwerk-keuken-baksteen-768w.webp" srcset="images/sloopwerk-keuken-baksteen-480w.webp 480w, images/sloopwerk-keuken-baksteen-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Keuken na sloopwerk door ABC Bouw" width="942" height="1214" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="84e7e5e9-0b65-4a09-9d47-eaa48d1af0b9">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/verbouw-keuken-af-768w.webp" alt="Keuken voor sloopwerk">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/sloopwerk-keuken-vloer-768w.webp" alt="Keuken na sloopwerk door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
                 </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_4_titel">Sloopwerk keuken</h3>
-                    <p class="project-card__desc" data-cms="project_4_tekst">Keuken volledig gesloopt inclusief metselwerk en vloer.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
-              </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
             </div>
-          </div>
-
-          <!-- Slide 3 -->
-          <div class="projects__slide">
-            <div class="projects__grid">
-              <div class="project-card" data-animate="">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/badkamer-douche-tegels-768w.webp" srcset="images/badkamer-douche-tegels-480w.webp 480w, images/badkamer-douche-tegels-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Badkamer voor sloopwerk" width="942" height="1249" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/sloopwerk-badkamer-muren-768w.webp" srcset="images/sloopwerk-badkamer-muren-480w.webp 480w, images/sloopwerk-badkamer-muren-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Badkamer na sloopwerk door ABC Bouw" width="942" height="1256" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
-                </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_5_titel">Sloopwerk badkamer</h3>
-                    <p class="project-card__desc" data-cms="project_5_tekst">Badkamer volledig gestript tot op de muren.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/sloopwerk-keuken">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Sloopwerk keuken</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Keuken volledig gestript en klaargemaakt voor nieuwe indeling.</p>
               </div>
-
-              <div class="project-card" data-animate="" data-delay="1">
-                <div class="project-card__image">
-                  <img-comparison-slider>
-                    <figure slot="first" class="comparison-figure">
-                      <img src="images/toilet-voor-renovatie-768w.webp" srcset="images/toilet-voor-renovatie-480w.webp 480w, images/toilet-voor-renovatie-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Toilet voor sloopwerk" width="942" height="1214" loading="lazy" decoding="async">
-                    </figure>
-                    <figure slot="second" class="comparison-figure">
-                      <img src="images/sloopwerk-toilet-gestript-768w.webp" srcset="images/sloopwerk-toilet-gestript-480w.webp 480w, images/sloopwerk-toilet-gestript-768w.webp 768w" sizes="(max-width: 768px) 100vw, 50vw" alt="Toilet na sloopwerk door ABC Bouw" width="942" height="1229" loading="lazy" decoding="async">
-                    </figure>
-                    <div slot="handle" style="width: 34px;">
-                      <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
-                        <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
-                        <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
-                      </svg>
-                    </div>
-                  </img-comparison-slider>
-                  <span class="comparison-label comparison-label--before">Voor</span>
-                  <span class="comparison-label comparison-label--after">Na</span>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="92233b75-2c9d-4be7-9f21-952b78ea9bfd">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/grondwerk-tuin-voor-768w.webp" alt="Achtertuin voor grondwerk en straatwerk">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/grondwerk-tuin-grond-768w.webp" alt="Achtertuin na grondwerk door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
                 </div>
-                <div class="project-card__info">
-                  <div class="project-card__content">
-                    <h3 class="project-card__title" data-cms="project_6_titel">Sloopwerk toilet</h3>
-                    <p class="project-card__desc" data-cms="project_6_tekst">Toilet volledig gestript en klaar voor nieuw tegelwerk.</p>
-                  </div>
-                  <div class="project-card__btn"></div>
-                </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
+            </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/straatwerk-achtertuin">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Straatwerk achtertuin</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Herinrichting van de achtertuin met strak eindresultaat.</p>
               </div>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="4510786c-5582-4702-a3a9-d6714b0f40f0">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/keuken-voor-renovatie-768w.webp" alt="Keuken voor sloopwerk">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/sloopwerk-keuken-baksteen-768w.webp" alt="Keuken na sloopwerk door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
+                </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
+            </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/sloopwerk-keuken-2">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Sloopwerk keuken</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Keuken volledig gesloopt inclusief metselwerk en vloer.</p>
+              </div>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="ed3964bb-9386-44e7-9680-7e01e91b0c76">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/badkamer-douche-tegels-768w.webp" alt="Badkamer voor sloopwerk">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/sloopwerk-badkamer-muren-768w.webp" alt="Badkamer na sloopwerk door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
+                </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
+            </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/sloopwerk-badkamer">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Sloopwerk badkamer</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Badkamer volledig gestript tot op de muren.</p>
+              </div>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><div class="project-card" data-animate="" data-cms-generated="" data-cms-entry="217f25b6-0930-47c5-9712-07e114c289ec">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/toilet-voor-renovatie-768w.webp" alt="Toilet voor sloopwerk">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" src="https://www.abc-bouwbv.nl/images/sloopwerk-toilet-gestript-768w.webp" alt="Toilet na sloopwerk door ABC Bouw">
+                  
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
+                </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
+            </div>
+            
+            <a class="project-card__info" data-cms-prop-href="url" href="/projecten/sloopwerk-toilet">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel">Sloopwerk toilet</h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting">Toilet volledig gestript en klaar voor nieuw tegelwerk.</p>
+              </div>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div><!--/cms:items--><template data-cms-item="">
+            <div class="project-card" data-animate="">
+            <div class="project-card__image" data-cms-if="voor_na.voor">
+              <img-comparison-slider>
+                <figure slot="first" class="comparison-figure">
+                  <img data-cms-prop="voor_na.voor" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+                </figure>
+                <figure slot="second" class="comparison-figure">
+                  <img data-cms-if="voor_na.na" data-cms-prop="voor_na.na" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+                  <img data-cms-if="!voor_na.na" data-cms-prop="foto" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+                </figure>
+                <div slot="handle" style="width: 34px;">
+                  <svg width="34" height="34" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                    <circle fill="#FF0101" cx="21" cy="21" r="21"></circle>
+                    <path fill="white" d="M25.5 19.75H15.91V15.91L11.12 20.71L15.91 25.5V21.67H25.5V25.5L30.3 20.71L25.5 15.91V19.75Z"></path>
+                  </svg>
+                </div>
+              </img-comparison-slider>
+              <span class="comparison-label comparison-label--before">Voor</span>
+              <span class="comparison-label comparison-label--after">Na</span>
+            </div>
+            <div class="project-card__image" data-cms-if="!voor_na.voor">
+              <img data-cms-prop="foto" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+            </div>
+            <a class="project-card__info" data-cms-prop-href="url">
+              <div class="project-card__content">
+                <h3 class="project-card__title" data-cms-prop="titel"></h3>
+                <p class="project-card__desc" data-cms-prop="samenvatting"></p>
+              </div>
+              <div class="project-card__btn" aria-hidden="true">»</div>
+            </a>
+            </div>
+              </template>
+              <p data-cms-collection-empty="" hidden="">Binnenkort vindt u hier onze projecten.</p>
             </div>
           </div>
         </div>
@@ -624,9 +648,6 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
         </button>
         <div class="carousel-dots" id="projectDots">
-          <button class="carousel-dot active" data-slide="0" aria-label="Projecten slide 1"></button>
-          <button class="carousel-dot" data-slide="1" aria-label="Projecten slide 2"></button>
-          <button class="carousel-dot" data-slide="2" aria-label="Projecten slide 3"></button>
         </div>
         <button class="carousel-btn" id="projectNext" aria-label="Volgende">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
@@ -1086,7 +1107,7 @@
   <!-- Scripts -->
   <script src="js/app.js"></script>
   <script src="js/animations.js"></script>
-  <script src="js/sliders.js"></script>
+  <script src="js/sliders.js?v=2"></script>
   <script>
     customElements.whenDefined('img-comparison-slider').then(() => {
       document.querySelectorAll('img-comparison-slider').forEach(slider => {
