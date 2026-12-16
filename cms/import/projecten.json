@@ -1,0 +1,122 @@
+[
+  {
+    "titel": "Straatwerk tuinpad",
+    "samenvatting": "Nieuw tuinpad met strakke belijning en nette afwerking.",
+    "foto": {
+      "file": "images/straatwerk-tuinpad-af-768w.webp",
+      "alt": "Straatwerk tuinpad na renovatie door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/straatwerk-tuinpad-detail-768w.webp",
+        "alt": "Straatwerk tuinpad voor renovatie"
+      },
+      "na": {
+        "file": "images/straatwerk-tuinpad-af-768w.webp",
+        "alt": "Straatwerk tuinpad na renovatie door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "straatwerk-tuinpad"
+  },
+  {
+    "titel": "Sloopwerk keuken",
+    "samenvatting": "Keuken volledig gestript en klaargemaakt voor nieuwe indeling.",
+    "foto": {
+      "file": "images/sloopwerk-keuken-vloer-768w.webp",
+      "alt": "Keuken na sloopwerk door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/verbouw-keuken-af-768w.webp",
+        "alt": "Keuken voor sloopwerk"
+      },
+      "na": {
+        "file": "images/sloopwerk-keuken-vloer-768w.webp",
+        "alt": "Keuken na sloopwerk door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "sloopwerk-keuken"
+  },
+  {
+    "titel": "Straatwerk achtertuin",
+    "samenvatting": "Herinrichting van de achtertuin met strak eindresultaat.",
+    "foto": {
+      "file": "images/grondwerk-tuin-grond-768w.webp",
+      "alt": "Achtertuin na grondwerk door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/grondwerk-tuin-voor-768w.webp",
+        "alt": "Achtertuin voor grondwerk en straatwerk"
+      },
+      "na": {
+        "file": "images/grondwerk-tuin-grond-768w.webp",
+        "alt": "Achtertuin na grondwerk door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "straatwerk-achtertuin"
+  },
+  {
+    "titel": "Sloopwerk keuken",
+    "samenvatting": "Keuken volledig gesloopt inclusief metselwerk en vloer.",
+    "foto": {
+      "file": "images/sloopwerk-keuken-baksteen-768w.webp",
+      "alt": "Keuken na sloopwerk door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/keuken-voor-renovatie-768w.webp",
+        "alt": "Keuken voor sloopwerk"
+      },
+      "na": {
+        "file": "images/sloopwerk-keuken-baksteen-768w.webp",
+        "alt": "Keuken na sloopwerk door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "sloopwerk-keuken-2"
+  },
+  {
+    "titel": "Sloopwerk badkamer",
+    "samenvatting": "Badkamer volledig gestript tot op de muren.",
+    "foto": {
+      "file": "images/sloopwerk-badkamer-muren-768w.webp",
+      "alt": "Badkamer na sloopwerk door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/badkamer-douche-tegels-768w.webp",
+        "alt": "Badkamer voor sloopwerk"
+      },
+      "na": {
+        "file": "images/sloopwerk-badkamer-muren-768w.webp",
+        "alt": "Badkamer na sloopwerk door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "sloopwerk-badkamer"
+  },
+  {
+    "titel": "Sloopwerk toilet",
+    "samenvatting": "Toilet volledig gestript en klaar voor nieuw tegelwerk.",
+    "foto": {
+      "file": "images/sloopwerk-toilet-gestript-768w.webp",
+      "alt": "Toilet na sloopwerk door ABC Bouw"
+    },
+    "voor_na": {
+      "voor": {
+        "file": "images/toilet-voor-renovatie-768w.webp",
+        "alt": "Toilet voor sloopwerk"
+      },
+      "na": {
+        "file": "images/sloopwerk-toilet-gestript-768w.webp",
+        "alt": "Toilet na sloopwerk door ABC Bouw"
+      }
+    },
+    "uitgelicht": true,
+    "slug": "sloopwerk-toilet"
+  }
+]
