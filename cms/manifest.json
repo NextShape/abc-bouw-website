@@ -1,7 +1,13 @@
 {
   "version": 1,
   "generated": {
-    "sitemap.xml": "07e11f6a4dc84254"
+    "projecten/sloopwerk-badkamer.html": "1450462cdf00d099",
+    "projecten/sloopwerk-keuken-2.html": "01a59f5120c5edce",
+    "projecten/sloopwerk-keuken.html": "9f98265174ab3494",
+    "projecten/sloopwerk-toilet.html": "d81d7941929ae716",
+    "projecten/straatwerk-achtertuin.html": "35da1bece21043a1",
+    "projecten/straatwerk-tuinpad.html": "13efd9a431db8b3e",
+    "sitemap.xml": "3a44c0d61fe14a6c"
   },
   "redirects": [],
   "originals": {}
